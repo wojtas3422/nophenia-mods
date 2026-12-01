@@ -47,4 +47,10 @@
         "description": "Core mod for fan-made translations.",
         "download_url": "https://github.com/totobono4/nophenia-dream_translator_api/releases/latest/download/totobono4-dream_translator_api.zip"
     },
+    {
+        "author": "Luoury",
+        "mod_name": "More Moves for Nia",
+        "description": "Hold ~ to open a move wheel: duck sit, V sit, chair sit, hi every nia, sit, smile, stand.",
+        "download_url": "https://github.com/Luoury/more-moves-for-nia/releases/latest/download/MoreMovesForNia.zip"
+    }
 ]
