@@ -18,12 +18,6 @@
         "download_url": "https://github.com/wojtas3422/nophenia-level-loader/releases/download/0.0.1/wojtasa-stageLoader.zip"
     },
     {
-        "author": "Nodesrelda",
-        "mod_name": "Debug Menu",
-        "description": "Simple debug menu for nophenia, most notably allows flight (modified by wojtasa for Godot Mod Loader support).",
-        "download_url": "https://github.com/wojtas3422/nophenia-mods/raw/refs/heads/main/wojtasa-debugMenu.zip"
-    },
-    {
         "author": "Ideal",
         "mod_name": "Custom Music",
         "description": "Allows you to customize the in-game music, refer to steam guide found in the nophenia discord for info.",
@@ -46,17 +40,5 @@
         "mod_name": "Dream translator api",
         "description": "Core mod for fan-made translations.",
         "download_url": "https://github.com/totobono4/nophenia-dream_translator_api/releases/latest/download/totobono4-dream_translator_api.zip"
-    },
-    {
-        "author": "Luoury",
-        "mod_name": "More Moves for Nia",
-        "description": "Hold ~ to open a move wheel: duck sit, V sit, chair sit, hi every nia, sit, smile, stand.",
-        "download_url": "https://github.com/Luoury/more-moves-for-nia/releases/latest/download/MoreMovesForNia.zip"
-    },
-    {
-        "author": "Qutalin",
-        "mod_name": "nophenia — firstperson",
-        "description": "Allows you to play nophenia in first-person view. Press F10 to activate it.",
-        "download_url": "https://github.com/Qutalin/nophenia-firstperson/releases/latest/download/firstperson.zip"
     }
 ]
